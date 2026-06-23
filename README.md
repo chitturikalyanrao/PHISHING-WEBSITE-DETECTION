@@ -114,6 +114,7 @@ Example:
 https://www.google.com
 
 https://banking-verification-alert.com/login
+
 ⁠
 https://paypal-security-check-login.com⁠https://banking-verification-alert.com/login⁠https://secure-login-update-account.com⁠
 
